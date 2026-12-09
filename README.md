@@ -1,5 +1,5 @@
 # EX.No: 03 DEVELOP A DJANGO-BASED CRUD APPLICATION
-## Date: 25/11/2026
+## Date: 15 - 10 - 2026
 ## Name: T.S.Sai Srinivasan
 ## Department: Btech IT
 
